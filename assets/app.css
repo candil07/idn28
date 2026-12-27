@@ -189,3 +189,12 @@ html,body{overflow-x:hidden}
 .s8-hero p{min-height:52px}
 .s8-standings select{width:100%}
 @media (max-width:560px){#s8FeaturedWrap{min-height:232px}.s8-controls{min-height:210px}.s8-hero p{min-height:78px}}
+/* anti-CLS tahap 3: tinggi tetap blok dinamis */
+.s8-featured{height:158px;overflow-y:hidden}
+.s8-featured-card{height:150px;overflow:hidden}
+#s8Featured .s8-skel{height:150px;margin-bottom:0}
+.s8-chips{height:48px;overflow-y:hidden}
+.s8-match-hero{min-height:330px}
+#s8MatchDetail{min-height:900px}
+.s8-standings select{height:42px}
+@media (max-width:560px){.s8-match-hero{min-height:300px}}
