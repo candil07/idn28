@@ -323,10 +323,16 @@ function renderMatchPage(){
     setMeta('og:url',canon,true);
     var ld=document.createElement('script');ld.type='application/ld+json';
     ld.textContent=JSON.stringify({'@context':'https://schema.org','@type':'SportsEvent',name:dm.homeName+' vs '+dm.awayName,
-      sport:'Football',startDate:new Date(dm.matchTime_t).toISOString(),url:canon,
-      location:{'@type':'Place',name:dm.location||(dm.homeName+' home ground')},
+      description:desc,image:'https://idn28.score808.eu.org/assets/og-score808.png',
+      sport:'Football',startDate:new Date(dm.matchTime_t).toISOString(),
+      endDate:new Date(dm.matchTime_t+2*60*60*1000).toISOString(),
+      eventStatus:'https://schema.org/EventScheduled',url:canon,
+      location:{'@type':'Place',name:dm.location||(dm.homeName+' home ground'),
+        address:dm.location||(dm.homeName+' home ground')},
       homeTeam:{'@type':'SportsTeam',name:dm.homeName},awayTeam:{'@type':'SportsTeam',name:dm.awayName},
-      organizer:{'@type':'Organization',name:dm.leagueEn}});
+      performer:[{'@type':'SportsTeam',name:dm.homeName},{'@type':'SportsTeam',name:dm.awayName}],
+      organizer:{'@type':'Organization',name:dm.leagueEn,
+        url:'https://idn28.score808.eu.org/fixtures/?q='+encodeURIComponent(dm.leagueEn||'')}});
     document.head.appendChild(ld);
     var score=dm.state===0?'vs':(dm.homeScore+' - '+dm.awayScore);
     var meta=fmtDay(dm.matchTime_t)+' • '+fmtTime(dm.matchTime_t)+' '+tzName()+' • '+statusLabel(dm);
