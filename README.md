@@ -37,3 +37,8 @@ bahasa Inggris (global), jam kick-off otomatis mengikuti zona waktu pengunjung.
   https://idn28.score808.eu.org.
 - Keyword utama "score808" di title/H1/isi secara wajar, tanpa stuffing.
 - Jangan submit URL versi github.io ke Search Console; cukup domain custom-nya supaya sinyal tidak pecah.
+
+## Layout v2 (27 Des 2026)
+- Tanpa popup: setiap pertandingan punya URL sendiri `/match/?id=<matchId>&<home>-vs-<away>`.
+- Halaman liga: `/league/premier-league/`, `la-liga`, `serie-a`, `bundesliga`, `ligue-1`, `indonesia-liga-1`, `champions-league`.
+- Tema biru navy Score808, layout dua kolom (pertandingan + sidebar klasemen).
