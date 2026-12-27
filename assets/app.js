@@ -105,6 +105,26 @@ function loadFeatured(){
         +'<div class="s8-status '+(isLive(m)?'live':'')+'" style="text-align:left;margin-top:8px">'+esc(statusLabel(m))+'</div></a>';
     }).join('');
     wrap.style.display='';
+    if(document.body.getAttribute('data-page')==='home'){
+      var old=document.getElementById('s8HomeEventsLd');if(old)old.remove();
+      var ld=document.createElement('script');ld.type='application/ld+json';ld.id='s8HomeEventsLd';
+      ld.textContent=JSON.stringify({'@context':'https://schema.org','@type':'ItemList',
+        name:"Today's featured football matches on Score808",
+        itemListElement:list.slice(0,10).map(function(m,i){return {'@type':'ListItem',position:i+1,
+          item:{'@type':'SportsEvent',name:m.homeName+' vs '+m.awayName,sport:'Football',
+            description:m.homeName+' vs '+m.awayName+' ('+m.leagueEn+') live score, fixtures and result on Score808.',
+            image:'https://idn28.score808.eu.org/assets/og-score808.png',
+            startDate:new Date(m.matchTime_t).toISOString(),
+            endDate:new Date(m.matchTime_t+2*60*60*1000).toISOString(),
+            eventStatus:'https://schema.org/EventScheduled',
+            url:'https://idn28.score808.eu.org/match/?id='+m.matchId,
+            location:{'@type':'Place',name:m.homeName+' home ground',address:m.homeName+' home ground'},
+            homeTeam:{'@type':'SportsTeam',name:m.homeName},awayTeam:{'@type':'SportsTeam',name:m.awayName},
+            performer:[{'@type':'SportsTeam',name:m.homeName},{'@type':'SportsTeam',name:m.awayName}],
+            organizer:{'@type':'Organization',name:m.leagueEn,
+              url:'https://idn28.score808.eu.org/fixtures/?q='+encodeURIComponent(m.leagueEn||'')}}};})});
+      document.head.appendChild(ld);
+    }
   }).catch(function(){wrap.style.display='none';});
 }
 function filtered(){
