@@ -169,3 +169,8 @@ html,body{overflow-x:hidden}
   .s8-breadcrumb{overflow-wrap:anywhere}
   .s8-featured-card{flex-basis:240px}
 }
+/* tabel klasemen pas di sidebar/panel sempit, semua ukuran layar */
+.s8-sidecol table.s8-table,.s8-panel table.s8-table{min-width:0;font-size:13px}
+.s8-sidecol table.s8-table th,.s8-sidecol table.s8-table td,.s8-panel table.s8-table th,.s8-panel table.s8-table td{padding:7px 5px}
+.s8-sidecol table.s8-table th:nth-child(7),.s8-sidecol table.s8-table td:nth-child(7),.s8-panel table.s8-table th:nth-child(7),.s8-panel table.s8-table td:nth-child(7){display:none}
+.s8-sidecol table.s8-table td.team,.s8-panel table.s8-table td.team{white-space:normal;overflow-wrap:anywhere}
