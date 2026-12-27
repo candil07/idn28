@@ -198,3 +198,8 @@ html,body{overflow-x:hidden}
 #s8MatchDetail{min-height:900px}
 .s8-standings select{height:42px}
 @media (max-width:560px){.s8-match-hero{min-height:300px}}
+.s8-cta-row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:14px 0 6px}
+.s8-cta{flex:1 1 200px;max-width:300px;text-align:center;font-weight:900;font-size:15px;color:#fff;border-radius:12px;padding:13px 16px;box-shadow:var(--shadow)}
+.s8-cta:hover{text-decoration:none;filter:brightness(1.08)}
+.s8-cta-wa{background:linear-gradient(135deg,#128c4b,#25d366)}
+.s8-cta-yt{background:linear-gradient(135deg,#c40000,#ff2b2b)}

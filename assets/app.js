@@ -368,6 +368,8 @@ function renderMatchPage(){
       +'<div>'+logoHtml(dm.awayLogoUrl,dm.awayName,'big')+'<div class="tname">'+esc(dm.awayName)+'</div></div>'
       +'</div><div class="s8-detail-meta">'+meta+'</div>'
       +'<div class="s8-match-links"><a href="/live-scores/?q='+leagueQ+'">Live Scores</a><a href="/fixtures/?q='+leagueQ+'">Fixtures</a><a href="/results/?q='+leagueQ+'">Results</a><a href="/standings/?q='+leagueQ+'">Standings</a></div>'
+      +'<div class="s8-cta-row"><a class="s8-cta s8-cta-wa" href="https://www.whatsapp.com/channel/0029VbC7N00EQIaqwkJiAv0Y" target="_blank" rel="noopener">Join WhatsApp Channel</a>'
+      +'<a class="s8-cta s8-cta-yt" href="https://www.youtube.com/channel/UC9ys_plQC5pZYPDDQJgYRDg?sub_confirmation=1" target="_blank" rel="noopener">Subscribe on YouTube</a></div>'
       +'</section><div class="s8-detail-grid"><div class="s8-detail">';
     var main='';
     if(detail&&detail.event&&detail.event.length){
