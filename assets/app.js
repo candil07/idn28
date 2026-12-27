@@ -95,7 +95,7 @@ function loadFeatured(){
   fetchTimeout(API+'/api/merge/schedules?d='+SITE_D+'&lang='+LANG+'&_t='+Date.now())
   .then(function(r){return r.json();}).then(function(data){
     var list=((data&&data.matchList)||[]).filter(function(m){return m.homeId&&m.awayId;}).slice(0,12);
-    if(!list.length){wrap.style.display='none';return;}
+    if(!list.length){$('s8Featured').innerHTML='<div class="s8-empty" style="flex:1">No featured matches right now.</div>';return;}
     list.forEach(function(m){if(!state.byId[m.matchId])state.byId[m.matchId]=m;});
     $('s8Featured').innerHTML=list.map(function(m){
       var sc=m.state===0?fmtTime(m.matchTime_t):(m.homeScore+' - '+m.awayScore);
@@ -125,7 +125,7 @@ function loadFeatured(){
               url:'https://idn28.score808.eu.org/fixtures/?q='+encodeURIComponent(m.leagueEn||'')}}};})});
       document.head.appendChild(ld);
     }
-  }).catch(function(){wrap.style.display='none';});
+  }).catch(function(){var f=$('s8Featured');if(f)f.innerHTML='<div class="s8-empty" style="flex:1">Featured matches could not be loaded.</div>';});
 }
 function filtered(){
   return state.matches.filter(function(m){

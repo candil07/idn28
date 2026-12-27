@@ -181,3 +181,11 @@ html,body{overflow-x:hidden}
 #s8MatchDetail{min-height:560px}
 .s8-logo-img{aspect-ratio:1}
 @media (max-width:560px){#s8Featured{min-height:180px}#s8Matches{min-height:560px}#s8Standings{min-height:400px}}
+/* anti-CLS tahap 2: kunci tinggi blok di atas layar */
+#s8FeaturedWrap{min-height:248px}
+.s8-chips{min-height:40px}
+.s8-controls{min-height:172px}
+#s8Clock{display:inline-block;min-width:118px}
+.s8-hero p{min-height:52px}
+.s8-standings select{width:100%}
+@media (max-width:560px){#s8FeaturedWrap{min-height:232px}.s8-controls{min-height:210px}.s8-hero p{min-height:78px}}
