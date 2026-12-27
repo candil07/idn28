@@ -391,7 +391,18 @@ function setDate(ymd){state.date=ymd;
   if($('s8DateLabel'))$('s8DateLabel').textContent=fmtDateLabel(ymd);
   var fw=$('s8FeaturedWrap');if(fw&&ymd!==localToday())fw.style.display='none';
   loadSchedules(false);}
+function initNav(){
+  var btn=$('s8MenuBtn'),nav=$('s8Nav');
+  if(btn&&nav){btn.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    btn.setAttribute('aria-expanded',open?'true':'false');
+    btn.setAttribute('aria-label',open?'Close navigation menu':'Open navigation menu');});}
+  var path=location.pathname;
+  document.querySelectorAll('.s8-nav a,.s8-bottomnav a').forEach(function(a){
+    if(a.getAttribute('href')===path)a.setAttribute('aria-current','page');});
+}
 function init(){
+  initNav();
   tickClock();setInterval(tickClock,1000);
   var y=$('s8Year');if(y)y.textContent=new Date().getFullYear();
   if($('s8MatchDetail')){renderMatchPage();return;}

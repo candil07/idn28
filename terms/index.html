@@ -10,6 +10,7 @@
 <link rel="alternate" hreflang="en" href="https://idn28.score808.eu.org/terms/">
 <link rel="alternate" hreflang="x-default" href="https://idn28.score808.eu.org/terms/">
 <meta name="theme-color" content="#071633">
+<meta name="monetag" content="15186289d7ab958200e173db01d23378">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Score808">
 <meta property="og:title" content="Terms of Use – Score808">
@@ -26,7 +27,7 @@
 <link rel="apple-touch-icon" href="/assets/icon-192.png">
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="preconnect" href="https://dapiab.aifvfjuf56juh.cfd" crossorigin>
-<link rel="stylesheet" href="/assets/app.css?v=20261227c">
+<link rel="stylesheet" href="/assets/app.css?v=20261227d">
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://idn28.score808.eu.org/#organization", "name": "Score808", "url": "https://idn28.score808.eu.org/", "logo": "https://idn28.score808.eu.org/assets/icon-512.png"}, {"@type": "WebSite", "@id": "https://idn28.score808.eu.org/#website", "name": "Score808", "alternateName": "Score808 Livescore", "url": "https://idn28.score808.eu.org/", "publisher": {"@id": "https://idn28.score808.eu.org/#organization"}, "inLanguage": "en"}, {"@type": "WebPage", "@id": "https://idn28.score808.eu.org/terms/#webpage", "url": "https://idn28.score808.eu.org/terms/", "name": "Terms of Use – Score808", "description": "Score808 terms of use: acceptable use of the livescore service, data accuracy, intellectual property and liability.", "isPartOf": {"@id": "https://idn28.score808.eu.org/#website"}, "inLanguage": "en"}]}
 </script>
@@ -36,11 +37,32 @@
 <header class="s8-header"><div class="s8-wrap s8-header-in">
 <div class="s8-logo" aria-hidden="true">808</div>
 <div class="s8-brand"><p class="s8-title"><a href="/">Score808</a></p><p>Live football scores, fixtures, results &amp; standings</p></div>
-<nav class="s8-nav" aria-label="Main navigation"><a href="/">Home</a><a href="/live-scores/">Live Scores</a><a href="/fixtures/">Fixtures</a><a href="/results/">Results</a><a href="/standings/">Standings</a><a href="/about/">About</a></nav>
+<div class="s8-nav-wrap">
+<button class="s8-menu-btn" id="s8MenuBtn" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="s8Nav">&#9776;</button>
+<nav class="s8-nav" id="s8Nav" aria-label="Main navigation">
+<a href="/">Home</a>
+<a href="/live-scores/">Live Scores</a>
+<a href="/fixtures/">Fixtures</a>
+<a href="/results/">Results</a>
+<a href="/standings/">Standings</a>
+<details class="s8-dropdown"><summary>Leagues &#9662;</summary>
+<div class="s8-dropdown-menu">
+<a href="/league/premier-league/">Premier League</a>
+<a href="/league/la-liga/">La Liga</a>
+<a href="/league/serie-a/">Serie A</a>
+<a href="/league/bundesliga/">Bundesliga</a>
+<a href="/league/ligue-1/">Ligue 1</a>
+<a href="/league/indonesia-liga-1/">Indonesia Liga 1</a>
+<a href="/league/champions-league/">Champions League</a>
+</div></details>
+<a href="/about/">About</a>
+</nav>
+</div>
 <div class="s8-head-meta"><span class="s8-clock" id="s8Clock">--:--:--</span><span class="s8-live-badge"><span class="s8-live-dot"></span><span id="s8LiveCount">LIVE 0</span></span></div>
 </div></header><main class="s8-wrap" id="main">
 <nav class="s8-breadcrumb" aria-label="Breadcrumb"><a href="/">Score808</a> &rsaquo; <span>Terms of Use</span></nav>
 <section class="s8-hero"><h1>Terms of Use</h1></section>
+<div class="s8-adslot" role="complementary" aria-label="Advertisement"><span>Advertisement</span></div>
 <section class="s8-content"><p>Last updated: 27 December 2026. By using Score808 you agree to these terms.</p>
 <h2>The Service</h2>
 <p>Score808 provides football scores, fixtures, results, standings and match statistics for personal, non-commercial information purposes. Score808 does not provide live video, broadcasts, replays or highlights of matches, and does not offer betting or ticketing services.</p>
@@ -56,7 +78,13 @@
 <p>Score808 is provided "as is" without warranties of any kind. To the extent permitted by law, Score808 is not liable for losses arising from use of, or reliance on, the information on this site.</p>
 <h2>Contact</h2>
 <p><a href="mailto:contact@score808.eu.org">contact@score808.eu.org</a></p></section>
-</main><footer class="s8-footer"><div class="s8-wrap">
+</main><nav class="s8-bottomnav" aria-label="Mobile navigation">
+<a href="/" data-nav="/"><span class="ic">&#8962;</span>Home</a>
+<a href="/live-scores/" data-nav="/live-scores/"><span class="ic">&#9679;</span>Live</a>
+<a href="/fixtures/" data-nav="/fixtures/"><span class="ic">&#128197;</span>Fixtures</a>
+<a href="/results/" data-nav="/results/"><span class="ic">&#10003;</span>Results</a>
+<a href="/standings/" data-nav="/standings/"><span class="ic">&#9776;</span>Table</a>
+</nav><footer class="s8-footer"><div class="s8-wrap">
 <nav aria-label="Footer navigation">
 <a href="/">Score808 Home</a><a href="/live-scores/">Live Scores</a><a href="/fixtures/">Fixtures</a><a href="/results/">Results</a><a href="/standings/">Standings</a><a href="/about/">About</a><a href="/privacy-policy/">Privacy Policy</a><a href="/terms/">Terms of Use</a><a href="/dmca/">DMCA / Copyright</a>
 </nav>
@@ -65,6 +93,8 @@
 <p>Scores and statistics may be delayed or contain errors. Please verify important information with the official competition organiser.</p>
 <p>&copy; <span id="s8Year">2026</span> Score808. All rights reserved.</p>
 </div></footer>
-<script src="/assets/app.js?v=20261227c" defer></script>
+<script src="/assets/monetag-config.js?v=20261227d" defer></script>
+<script src="/assets/monetag.js?v=20261227d" defer></script>
+<script src="/assets/app.js?v=20261227d" defer></script>
 </body>
 </html>
