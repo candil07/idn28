@@ -14,7 +14,7 @@ function initials(name){var p=String(name||'?').replace(/[^A-Za-z ]/g,'').split(
 function logoUrl(u){if(!u)return '';var s=String(u);
   s=s.replace(/^https?:\/\/(zq\.win007\.com|zq\.titan007\.com)/,'https://cfcdn.aifvfjuf56juh.cfd/zqwin007');
   return s.replace(/^http:\/\//,'https://');}
-function logoHtml(url,name,cls){var u=logoUrl(url);return '<span class="s8-logo-img '+(cls||'')+'" aria-hidden="true">'+esc(initials(name))+(u?'<img alt="" width="54" height="54" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="'+esc(u)+'" onerror="this.remove()">':'')+'</span>';}
+function logoHtml(url,name,cls){var u=logoUrl(url);return '<span class="s8-logo-img '+(cls||'')+'" aria-hidden="true">'+esc(initials(name))+(u?'<img alt="" width="54" height="54" loading="lazy" decoding="async" referrerpolicy="origin" src="'+esc(u)+'" onerror="this.remove()">':'')+'</span>';}
 function localToday(){var d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');}
 function tzOffset(){return -new Date().getTimezoneOffset()/60;}
 function tzName(){try{var p=new Intl.DateTimeFormat('en',{timeZoneName:'short'}).formatToParts(new Date());for(var i=0;i<p.length;i++)if(p[i].type==='timeZoneName')return p[i].value;}catch(e){}return 'local time';}
