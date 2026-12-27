@@ -45,6 +45,5 @@ bahasa Inggris (global), jam kick-off otomatis mengikuti zona waktu pengunjung.
 
 ## Monetag
 - Meta verifikasi Monetag lama sudah dipasang di `<head>` semua halaman. Bila dashboard Monetag memberi meta baru untuk idn28, ganti nilai `content` meta `monetag` itu.
-- Iklan belum aktif sampai kode zone diisi: dashboard Monetag → Sites → tambah/verifikasi `idn28.score808.eu.org` → Add Zone (disarankan In-Page Push atau Vignette; MultiTag berisi popunder yang bisa mengganggu pengunjung dan SEO) → Get tag → salin `src` dan `data-zone` ke `assets/monetag-config.js`, lalu push file itu.
+- Monetag Vignette zone 12581767 (`https://dd133.com/vignette.min.js`) sudah dipasang di `<head>` semua halaman pada 27 Des 2026.
 - Format Push/MultiTag juga butuh file `sw.js` dari dashboard di root situs; kirim file itu untuk dipasang apa adanya.
-- Slot berlabel Advertisement sudah disiapkan dan hanya tampil setelah zone aktif.
