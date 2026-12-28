@@ -2,7 +2,7 @@
 'use strict';
 /* Score808 livescore app. Scores and match data only — no video or broadcast links are loaded or shown. */
 var API='https://dapiab.aifvfjuf56juh.cfd';
-var SITE_D='idn28.score808.eu.org';
+var SITE_D='www.score808.eu.org';
 var LANG=1; /* English */
 var $=function(id){return document.getElementById(id);};
 var page=document.body.getAttribute('data-page')||'home';
@@ -113,16 +113,16 @@ function loadFeatured(){
         itemListElement:list.slice(0,10).map(function(m,i){return {'@type':'ListItem',position:i+1,
           item:{'@type':'SportsEvent',name:m.homeName+' vs '+m.awayName,sport:'Football',
             description:m.homeName+' vs '+m.awayName+' ('+m.leagueEn+') live score, fixtures and result on Score808.',
-            image:'https://idn28.score808.eu.org/assets/og-score808.png',
+            image:'https://www.score808.eu.org/assets/og-score808.png',
             startDate:new Date(m.matchTime_t).toISOString(),
             endDate:new Date(m.matchTime_t+2*60*60*1000).toISOString(),
             eventStatus:'https://schema.org/EventScheduled',
-            url:'https://idn28.score808.eu.org/match/?id='+m.matchId,
+            url:'https://www.score808.eu.org/match/?id='+m.matchId,
             location:{'@type':'Place',name:m.homeName+' home ground',address:m.homeName+' home ground'},
             homeTeam:{'@type':'SportsTeam',name:m.homeName},awayTeam:{'@type':'SportsTeam',name:m.awayName},
             performer:[{'@type':'SportsTeam',name:m.homeName},{'@type':'SportsTeam',name:m.awayName}],
             organizer:{'@type':'Organization',name:m.leagueEn,
-              url:'https://idn28.score808.eu.org/fixtures/?q='+encodeURIComponent(m.leagueEn||'')}}};})});
+              url:'https://www.score808.eu.org/fixtures/?q='+encodeURIComponent(m.leagueEn||'')}}};})});
       document.head.appendChild(ld);
     }
   }).catch(function(){var f=$('s8Featured');if(f)f.innerHTML='<div class="s8-empty" style="flex:1">Featured matches could not be loaded.</div>';});
@@ -338,12 +338,12 @@ function renderMatchPage(){
     document.title=title+' – Score808';
     setMeta('description',desc);setMeta('og:title',title+' – Score808',true);
     setMeta('og:description',desc,true);setMeta('twitter:title',title+' – Score808');setMeta('twitter:description',desc);
-    var canon='https://idn28.score808.eu.org/match/?id='+dm.matchId;
+    var canon='https://www.score808.eu.org/match/?id='+dm.matchId;
     var link=document.querySelector('link[rel="canonical"]');if(link)link.setAttribute('href',canon);
     setMeta('og:url',canon,true);
     var ld=document.createElement('script');ld.type='application/ld+json';
     ld.textContent=JSON.stringify({'@context':'https://schema.org','@type':'SportsEvent',name:dm.homeName+' vs '+dm.awayName,
-      description:desc,image:'https://idn28.score808.eu.org/assets/og-score808.png',
+      description:desc,image:'https://www.score808.eu.org/assets/og-score808.png',
       sport:'Football',startDate:new Date(dm.matchTime_t).toISOString(),
       endDate:new Date(dm.matchTime_t+2*60*60*1000).toISOString(),
       eventStatus:'https://schema.org/EventScheduled',url:canon,
@@ -352,7 +352,7 @@ function renderMatchPage(){
       homeTeam:{'@type':'SportsTeam',name:dm.homeName},awayTeam:{'@type':'SportsTeam',name:dm.awayName},
       performer:[{'@type':'SportsTeam',name:dm.homeName},{'@type':'SportsTeam',name:dm.awayName}],
       organizer:{'@type':'Organization',name:dm.leagueEn,
-        url:'https://idn28.score808.eu.org/fixtures/?q='+encodeURIComponent(dm.leagueEn||'')}});
+        url:'https://www.score808.eu.org/fixtures/?q='+encodeURIComponent(dm.leagueEn||'')}});
     document.head.appendChild(ld);
     var score=dm.state===0?'vs':(dm.homeScore+' - '+dm.awayScore);
     var meta=fmtDay(dm.matchTime_t)+' • '+fmtTime(dm.matchTime_t)+' '+tzName()+' • '+statusLabel(dm);

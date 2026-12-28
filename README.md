@@ -1,4 +1,4 @@
-# Score808 – GitHub Pages (idn28.score808.eu.org)
+# Score808 – GitHub Pages (www.score808.eu.org)
 
 Versi GitHub Pages dari template livescore Candil Pro Studio, target keyword **score808**,
 bahasa Inggris (global), jam kick-off otomatis mengikuti zona waktu pengunjung.
@@ -16,10 +16,10 @@ bahasa Inggris (global), jam kick-off otomatis mengikuti zona waktu pengunjung.
 3. Repo → Settings → Pages → Source: **Deploy from a branch**, branch `main`, folder `/ (root)`.
 4. Di DNS domain score808.eu.org, buat record **CNAME**: host `idn28` → `candil07.github.io`
    (ganti candil07 bila repo memakai akun lain).
-5. Settings → Pages → Custom domain: `idn28.score808.eu.org` (file CNAME sudah ada di paket),
+5. Settings → Pages → Custom domain: `www.score808.eu.org` (file CNAME sudah ada di paket),
    tunggu DNS check hijau, lalu aktifkan **Enforce HTTPS**.
-6. Google Search Console: tambah properti `https://idn28.score808.eu.org/`, submit sitemap
-   `https://idn28.score808.eu.org/sitemap.xml`.
+6. Google Search Console: tambah properti `https://www.score808.eu.org/`, submit sitemap
+   `https://www.score808.eu.org/sitemap.xml`.
 
 ## Catatan aman takedown / Google
 - Tidak ada tombol/link streaming, video, replay, atau highlights. Isi situs hanya skor & data pertandingan.
@@ -34,7 +34,7 @@ bahasa Inggris (global), jam kick-off otomatis mengikuti zona waktu pengunjung.
 ## SEO
 - Title, meta description, canonical, Open Graph, Twitter Card, JSON-LD (Organization, WebSite,
   WebPage, Breadcrumb, FAQ di beranda) sudah terpasang per halaman, semua menunjuk domain
-  https://idn28.score808.eu.org.
+  https://www.score808.eu.org.
 - Keyword utama "score808" di title/H1/isi secara wajar, tanpa stuffing.
 - Jangan submit URL versi github.io ke Search Console; cukup domain custom-nya supaya sinyal tidak pecah.
 
