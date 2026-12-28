@@ -203,3 +203,23 @@ html,body{overflow-x:hidden}
 .s8-cta:hover{text-decoration:none;filter:brightness(1.08)}
 .s8-cta-wa{background:linear-gradient(135deg,#128c4b,#25d366)}
 .s8-cta-yt{background:linear-gradient(135deg,#c40000,#ff2b2b)}
+
+/* Mobile navigation professional 2026-12-28: CSS only, no extra request */
+@media (max-width:820px){
+ .s8-header{background:rgba(4,14,34,.88);backdrop-filter:blur(16px) saturate(1.4);-webkit-backdrop-filter:blur(16px) saturate(1.4)}
+ .s8-header-in{padding:9px 0;flex-wrap:nowrap}
+ .s8-menu-btn{display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:13px;background:linear-gradient(180deg,rgba(47,155,255,.28),rgba(20,121,230,.14));border-color:rgba(120,190,255,.35);font-size:21px;transition:transform .18s,background .18s}
+ .s8-menu-btn:active{transform:scale(.94)}
+ .s8-nav{top:calc(100% + 8px);left:12px;right:12px;border:1px solid rgba(120,190,255,.25);border-radius:18px;background:rgba(5,18,43,.97);box-shadow:0 22px 50px rgba(0,0,0,.5);padding:8px;gap:3px;animation:s8navin .22s ease}
+ @keyframes s8navin{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
+ .s8-nav a,.s8-dropdown>summary{padding:13px 14px;font-size:15.5px;border-radius:12px;display:flex;align-items:center;justify-content:space-between}
+ .s8-nav a[aria-current="page"]{background:linear-gradient(90deg,rgba(47,155,255,.38),rgba(47,155,255,.12));box-shadow:inset 3px 0 0 #2f9bff}
+ .s8-bottomnav{left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom));border:1px solid rgba(120,190,255,.28);border-radius:20px;background:rgba(4,14,34,.92);backdrop-filter:blur(16px) saturate(1.4);-webkit-backdrop-filter:blur(16px) saturate(1.4);box-shadow:0 16px 40px rgba(0,0,0,.5);padding:6px}
+ .s8-bottomnav a{position:relative;border-radius:14px;padding:7px 2px 6px;font-size:10.5px;letter-spacing:.2px;transition:background .18s,color .18s}
+ .s8-bottomnav a .ic{display:flex;justify-content:center;margin-bottom:2px}
+ .s8-bottomnav a .ic svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+ .s8-bottomnav a[aria-current="page"]{color:#fff;background:linear-gradient(180deg,rgba(47,155,255,.42),rgba(20,121,230,.22));box-shadow:inset 0 1px 0 rgba(255,255,255,.25)}
+ .s8-bottomnav a[data-nav="/live-scores/"] .ic{color:#ff4655}
+ body{padding-bottom:86px}
+}
+@media (prefers-reduced-motion:reduce){.s8-nav{animation:none}.s8-menu-btn{transition:none}}
